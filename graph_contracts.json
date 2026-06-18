@@ -1,0 +1,575 @@
+[
+  {
+    "id": "P1_a",
+    "linked_to": "P1.a",
+    "title": "C2 e grafico di y=-|x|",
+    "mathematical_object": "Circonferenza x^2+y^2=4 e funzione f_{-1}(x)=-|x|",
+    "viewport": {
+      "x_min": -2.4,
+      "x_max": 2.4,
+      "y_min": -2.4,
+      "y_max": 2.4
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "(-sqrt2,-sqrt2)",
+        "x": -1.41421,
+        "y": -1.41421
+      },
+      {
+        "label": "(sqrt2,-sqrt2)",
+        "x": 1.41421,
+        "y": -1.41421
+      }
+    ],
+    "intersections": [
+      {
+        "with": "y=-|x|",
+        "points": [
+          [
+            -1.41421,
+            -1.41421
+          ],
+          [
+            1.41421,
+            -1.41421
+          ]
+        ]
+      }
+    ],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [
+      {
+        "label": "settore",
+        "description": "Settore circolare nel semipiano y<=0 di ampiezza pi/2, area pi, contorno 4+pi."
+      }
+    ],
+    "caption": "Circonferenza C2 e funzione y=-|x|; il settore inferiore ha area pi e contorno 4+pi.",
+    "hand_drawing_steps": [
+      "Disegna gli assi.",
+      "Traccia C2 di raggio 2.",
+      "Traccia y=-|x|.",
+      "Evidenzia il settore inferiore di ampiezza pi/2."
+    ]
+  },
+  {
+    "id": "P1_b",
+    "linked_to": "P1.b",
+    "title": "Semicirconferenza superiore g(x)=sqrt(4-x^2)",
+    "mathematical_object": "g(x)=sqrt(4-x^2) su [-2,2]",
+    "viewport": {
+      "x_min": -2.4,
+      "x_max": 2.4,
+      "y_min": -0.4,
+      "y_max": 2.4
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "(-2,0)",
+        "x": -2,
+        "y": 0
+      },
+      {
+        "label": "(0,2)",
+        "x": 0,
+        "y": 2
+      },
+      {
+        "label": "(2,0)",
+        "x": 2,
+        "y": 0
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [
+      {
+        "label": "verticali agli estremi",
+        "at": [
+          [
+            -2,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      }
+    ],
+    "areas_or_regions": [],
+    "caption": "g e' la meta' superiore di C2: crescente in [-2,0], decrescente in [0,2], immagine [0,2].",
+    "hand_drawing_steps": [
+      "Segna (-2,0),(0,2),(2,0).",
+      "Unisci con un arco semicircolare.",
+      "Indica crescita e decrescita."
+    ]
+  },
+  {
+    "id": "P1_c",
+    "linked_to": "P1.c",
+    "title": "Quadrilatero AMOR di area massima",
+    "mathematical_object": "Quarto di circonferenza e quadrato di vertice A=(sqrt2,sqrt2)",
+    "viewport": {
+      "x_min": -0.3,
+      "x_max": 2.3,
+      "y_min": -0.3,
+      "y_max": 2.3
+    },
+    "aspect_mode": "equal_units",
+    "mobile_render": {
+      "preferred_width_px": 720,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "A=(sqrt2,sqrt2)",
+        "x": 1.41421,
+        "y": 1.41421
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [
+      {
+        "label": "AMOR",
+        "description": "Quadrato di lato sqrt2, area 2, perimetro 4 sqrt2."
+      }
+    ],
+    "caption": "Il massimo si ottiene per A=(sqrt2,sqrt2): il rettangolo AMOR e' un quadrato.",
+    "hand_drawing_steps": [
+      "Disegna il primo quadrante.",
+      "Traccia il quarto di circonferenza.",
+      "Segna A=(sqrt2,sqrt2).",
+      "Completa il quadrato sugli assi."
+    ]
+  },
+  {
+    "id": "P1_d",
+    "linked_to": "P1.d",
+    "title": "Funzione integrale F",
+    "mathematical_object": "F(x)=int_{-2}^x sqrt(4-t^2) dt",
+    "viewport": {
+      "x_min": -2.3,
+      "x_max": 2.3,
+      "y_min": -0.4,
+      "y_max": 6.8
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "(-2,0)",
+        "x": -2,
+        "y": 0
+      },
+      {
+        "label": "flesso (0,pi)",
+        "x": 0,
+        "y": 3.14159
+      },
+      {
+        "label": "(2,2pi)",
+        "x": 2,
+        "y": 6.28319
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [
+      {
+        "label": "tangente nel flesso",
+        "equation": "y=2x+pi"
+      }
+    ],
+    "areas_or_regions": [],
+    "caption": "F cresce da 0 a 2pi, convessa su (-2,0), concava su (0,2), flesso in (0,pi).",
+    "hand_drawing_steps": [
+      "Segna (-2,0),(0,pi),(2,2pi).",
+      "Traccia una curva crescente.",
+      "Cambia concavita' in x=0.",
+      "Aggiungi la tangente y=2x+pi."
+    ]
+  },
+  {
+    "id": "P2_G1",
+    "linked_to": "P2.b",
+    "title": "Grafico di gamma_1 (funzione f)",
+    "mathematical_object": "f(x)=(x-x^2)e^{x-x^2}",
+    "viewport": {
+      "x_min": -2.2,
+      "x_max": 3.2,
+      "y_min": -0.45,
+      "y_max": 0.42
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "min (-1/phi,-1/e)",
+        "x": -0.61803,
+        "y": -0.36788
+      },
+      {
+        "label": "zero 0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "label": "max (1/2, e^{1/4}/4)",
+        "x": 0.5,
+        "y": 0.32103
+      },
+      {
+        "label": "zero 1",
+        "x": 1,
+        "y": 0
+      },
+      {
+        "label": "min (phi,-1/e)",
+        "x": 1.61803,
+        "y": -0.36788
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [
+      {
+        "label": "orizzontale",
+        "equation": "y=0"
+      }
+    ],
+    "tangents": [],
+    "areas_or_regions": [],
+    "caption": "gamma_1 e' simmetrica rispetto a x=1/2 e tende a y=0; immagine [-1/e, e^{1/4}/4].",
+    "hand_drawing_steps": [
+      "Traccia l'asintoto y=0.",
+      "Segna zeri, minimi e massimo.",
+      "Usa la simmetria rispetto a x=1/2."
+    ]
+  },
+  {
+    "id": "P2_G2",
+    "linked_to": "P2.c",
+    "title": "gamma_1 e gamma_2: triangolo ABC e segmento massimo",
+    "mathematical_object": "f(x)=(x-x^2)e^{x-x^2}, g(x)=(1-x-x^2)e^{x-x^2}",
+    "viewport": {
+      "x_min": -2.2,
+      "x_max": 2.4,
+      "y_min": -1.45,
+      "y_max": 1.12
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "A=(-phi,0)",
+        "x": -1.61803,
+        "y": 0
+      },
+      {
+        "label": "B=(1/phi,0)",
+        "x": 0.61803,
+        "y": 0
+      },
+      {
+        "label": "C=(0,1)",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "label": "I=(1/2,e^{1/4}/4)",
+        "x": 0.5,
+        "y": 0.32103
+      }
+    ],
+    "intersections": [
+      {
+        "with": "gamma_2",
+        "points": [
+          [
+            0.5,
+            0.32103
+          ]
+        ]
+      }
+    ],
+    "asymptotes": [
+      {
+        "label": "orizzontale",
+        "equation": "y=0"
+      }
+    ],
+    "tangents": [],
+    "areas_or_regions": [
+      {
+        "label": "P1P2 massimo",
+        "description": "Segmento verticale massimo sqrt2 e^{-1/4} all'ascissa (1+sqrt2)/2, sotto l'asse x."
+      },
+      {
+        "label": "Estremi del segmento massimo",
+        "description": "All'ascissa D=(1+sqrt(2))/2 il segmento verticale massimo sta sotto l'asse x.",
+        "upper_point": {
+          "x": "(1+sqrt(2))/2",
+          "y": "-e^(-1/4)/4"
+        },
+        "lower_point": {
+          "x": "(1+sqrt(2))/2",
+          "y": "(-1/4-sqrt(2))*e^(-1/4)"
+        }
+      }
+    ],
+    "caption": "Le curve si incontrano solo in I; il triangolo ABC e' rettangolo in C.",
+    "hand_drawing_steps": [
+      "Segna A,B,C.",
+      "Traccia le due curve.",
+      "Evidenzia l'intersezione I.",
+      "Disegna il segmento verticale massimo."
+    ],
+    "window": {
+      "y_min": -1.45,
+      "y_max": 1.12
+    }
+  },
+  {
+    "id": "P2_G3",
+    "linked_to": "P2.d",
+    "title": "Regioni equivalenti R e R'",
+    "mathematical_object": "Aree tra gamma_1, gamma_2 e le rette x=0, x=1",
+    "viewport": {
+      "x_min": -0.15,
+      "x_max": 1.15,
+      "y_min": -1.15,
+      "y_max": 1.1
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "I=(1/2,e^{1/4}/4)",
+        "x": 0.5,
+        "y": 0.32103
+      },
+      {
+        "label": "T1",
+        "x": 1,
+        "y": 0,
+        "reason": "Estremo superiore di R' sulla retta x=1"
+      },
+      {
+        "label": "T2",
+        "x": 1,
+        "y": -1,
+        "reason": "Estremo inferiore di R' sulla retta x=1"
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [
+      {
+        "label": "R",
+        "description": "Tra le curve e l'asse y su [0,1/2], area e^{1/4}-1."
+      },
+      {
+        "label": "R'",
+        "description": "Tra le curve e x=1 su [1/2,1], area e^{1/4}-1."
+      }
+    ],
+    "caption": "Le due regioni R e R' hanno la stessa area e^{1/4}-1.",
+    "hand_drawing_steps": [
+      "Lavora su 0<=x<=1.",
+      "Colora R su [0,1/2].",
+      "Colora R' su [1/2,1].",
+      "Traccia la retta x=1."
+    ],
+    "window": {
+      "y_min": -1.15,
+      "y_max": 1.1
+    }
+  },
+  {
+    "id": "Q3_G1",
+    "question": 3,
+    "linked_to": "Q3",
+    "title": "Funzione a tratti del profilo",
+    "mathematical_object": "f(x)=-4x^2-8x su [-1,0]; f(x)=1+tan(x+3pi/4) su (0,2]",
+    "viewport": {
+      "x_min": -1.1,
+      "x_max": 2.1,
+      "y_min": -0.3,
+      "y_max": 4.4
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "(-1,4)",
+        "x": -1,
+        "y": 4
+      },
+      {
+        "label": "punto angoloso (0,0)",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "label": "flesso (pi/4,1)",
+        "x": 0.7854,
+        "y": 1
+      },
+      {
+        "label": "(2,~3.69)",
+        "x": 2,
+        "y": 3.688
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [],
+    "areas_or_regions": [],
+    "caption": "f e' continua su [-1,2] ma non derivabile in x=0 (pendenze laterali -8 e 2).",
+    "hand_drawing_steps": [
+      "Disegna l'arco di parabola da (-1,4) a (0,0).",
+      "Disegna il ramo di tangente.",
+      "Segna il punto angoloso in 0.",
+      "Segna il flesso in (pi/4,1)."
+    ]
+  },
+  {
+    "id": "Q5_G1",
+    "question": 5,
+    "linked_to": "Q5",
+    "title": "Curve tangenti",
+    "mathematical_object": "y=e^x e y=6-9e^{-x}",
+    "viewport": {
+      "x_min": 0.0,
+      "x_max": 2.0,
+      "y_min": -3.5,
+      "y_max": 8.0
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "T=(ln3,3)",
+        "x": 1.09861,
+        "y": 3
+      }
+    ],
+    "intersections": [
+      {
+        "with": "y=6-9e^{-x}",
+        "points": [
+          [
+            1.09861,
+            3
+          ]
+        ]
+      }
+    ],
+    "asymptotes": [
+      {
+        "label": "asintoto di y=6-9e^{-x}",
+        "equation": "y=6"
+      }
+    ],
+    "tangents": [
+      {
+        "label": "tangente comune in T",
+        "slope": 3
+      }
+    ],
+    "areas_or_regions": [],
+    "caption": "Per k=9 le due curve sono tangenti nel punto (ln3,3).",
+    "hand_drawing_steps": [
+      "Traccia y=e^x.",
+      "Traccia y=6-9e^{-x}.",
+      "Segna il punto di contatto T."
+    ]
+  },
+  {
+    "id": "Q6_G1",
+    "question": 6,
+    "linked_to": "Q6",
+    "title": "Polinomio e tangente",
+    "mathematical_object": "f(x)=-x^2+2x+3 e retta y=2x+3",
+    "viewport": {
+      "x_min": -0.5,
+      "x_max": 3.3,
+      "y_min": -1.0,
+      "y_max": 10.0
+    },
+    "aspect_mode": "free",
+    "mobile_render": {
+      "preferred_width_px": 820,
+      "allow_horizontal_scroll": false,
+      "open_fullscreen": true
+    },
+    "notable_points": [
+      {
+        "label": "T=(0,3)",
+        "x": 0,
+        "y": 3
+      }
+    ],
+    "intersections": [],
+    "asymptotes": [],
+    "tangents": [
+      {
+        "label": "tangente in x=0",
+        "equation": "y=2x+3"
+      }
+    ],
+    "areas_or_regions": [
+      {
+        "label": "integrale",
+        "description": "Area sottesa da f su [0,3] pari a 9."
+      }
+    ],
+    "caption": "Una soluzione e' f(x)=-x^2+2x+3, tangente a y=2x+3 in x=0.",
+    "hand_drawing_steps": [
+      "Traccia la parabola.",
+      "Traccia la tangente y=2x+3.",
+      "Segna T=(0,3)."
+    ]
+  }
+]

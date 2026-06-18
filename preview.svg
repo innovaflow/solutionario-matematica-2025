@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="76" y="74" width="1048" height="482" rx="28" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+  <text x="120" y="168" font-family="Arial, sans-serif" font-size="34" fill="#2563eb" font-weight="700">Seconda prova di Matematica</text>
+  <text x="120" y="254" font-family="Arial, sans-serif" font-size="72" fill="#111827" font-weight="800">Solutionario Matematica 2025</text>
+  <text x="120" y="330" font-family="Arial, sans-serif" font-size="34" fill="#374151">Soluzioni complete, risultati rapidi e grafici leggibili da smartphone.</text>
+  <text x="120" y="430" font-family="Arial, sans-serif" font-size="30" fill="#111827">Risultati rapidi - svolgimenti completi - grafici mobile</text>
+  <rect x="120" y="470" width="296" height="54" rx="12" fill="#2563eb"/>
+  <text x="148" y="507" font-family="Arial, sans-serif" font-size="25" fill="#ffffff" font-weight="700">Apri il solutionario</text>
+</svg>
